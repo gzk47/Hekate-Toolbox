@@ -32,10 +32,10 @@ include $(DEVKITPRO)/libnx/switch_rules
 #---------------------------------------------------------------------------------
 VERSION_MAJOR := 4
 VERSION_MINOR := 0
-VERSION_MICRO := 4
+VERSION_MICRO := 5
 
 APP_TITLE	:=	Hekate Toolbox
-APP_AUTHOR	:=	WerWolv, cathery
+APP_AUTHOR	:=	WerWolv, cathery, gzk_47
 APP_VERSION	:=	${VERSION_MAJOR}.${VERSION_MINOR}.${VERSION_MICRO}
 
 TARGET		:=	HekateToolbox
